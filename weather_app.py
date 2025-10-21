@@ -21,7 +21,7 @@ def main():
     # STREAMLIT UI
     # -------------------------------
     st.set_page_config(page_title="Weather Forecast", page_icon="🌦️")
-    st.title("🌦️ Real-Time Weather Forecast App (Free)")
+    st.title("🌦️ Real-Time Weather Forecast App")
     st.write("Get live weather data and predict next hour’s temperature — built with free tools.")
 
     if API_KEY == "your_api_key_here":
